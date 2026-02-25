@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">General Store Billing Software Logo</title>
+  <desc id="desc">Minimalist blue and white logo combining a shopping cart with cloud and lightning bolt symbols.</desc>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1024" height="1024" fill="#FFFFFF"/>
+
+  <!-- Icon container -->
+  <g transform="translate(132 180)">
+    <!-- Cloud shape -->
+    <path d="M566 208c0-78-63-141-141-141-57 0-106 34-128 82-11-5-24-8-37-8-48 0-87 39-87 87 0 48 39 87 87 87h284c58 0 105-47 105-105 0-53-39-98-90-103z"
+          fill="#1E5EFF"/>
+
+    <!-- Lightning bolt inside cloud -->
+    <path d="M443 143l-88 135h67l-31 111 121-157h-73l36-89z"
+          fill="#FFFFFF"/>
+
+    <!-- Shopping cart frame -->
+    <g transform="translate(28 230)">
+      <path d="M40 22h74l60 225h324l56-170H185"
+            fill="none" stroke="#1E5EFF" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="176" y1="248" x2="562" y2="248"
+            stroke="#1E5EFF" stroke-width="30" stroke-linecap="round"/>
+      <circle cx="224" cy="328" r="44" fill="#1E5EFF"/>
+      <circle cx="500" cy="328" r="44" fill="#1E5EFF"/>
+      <circle cx="224" cy="328" r="18" fill="#FFFFFF"/>
+      <circle cx="500" cy="328" r="18" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(512 892)" text-anchor="middle">
+    <text x="0" y="0" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="52" font-weight="700" fill="#1E5EFF" letter-spacing="0.5">
+      GENERAL STORE BILLING
+    </text>
+    <text x="0" y="58" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="30" font-weight="500" fill="#4E6FBF" letter-spacing="3.2">
+      CLOUD SOFTWARE
+    </text>
+  </g>
+</svg>

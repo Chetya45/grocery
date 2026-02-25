@@ -1,0 +1,40 @@
+name: general_store_billing
+description: General Store Billing and Stock Management starter app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  crypto: ^3.0.6
+  cupertino_icons: ^1.0.8
+  csv: ^6.0.0
+  esc_pos_utils_plus: ^2.0.4
+  file_selector: ^1.0.3
+  flutter_svg: ^2.0.10+1
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  pdf: ^3.11.3
+  print_bluetooth_thermal:
+    path: third_party/print_bluetooth_thermal
+  printing: ^5.14.2
+  sqflite: ^2.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/general_store_billing_logo.svg
+    - assets/OpenSans-Regular.ttf
+    - assets/OpenSans-Bold.ttf
+    - assets/OpenSans-Italic.ttf
+    - assets/OpenSans-BoldItalic.ttf
